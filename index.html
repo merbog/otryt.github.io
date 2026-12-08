@@ -67,6 +67,13 @@
 		<h4>Whisky Maker's Mark 45 proc., 700 ml od Karoliny i Tao</h4>
 		<p>Kolejny trunek rozlany do butelek w pierwszym dziesięcioleciu obecnego wieku. Walory smakowe tego bourbonu będą zdecydowanie lepsze od zawartości butelki zdjętej obecnie z półki sklepowej. Tylko jedna butelka trafi na licytację.<br /><span>Cena wywoławcza - 150 zł</span></p><p>&nbsp;</p>
 	</section>
+	<section id="Zestaw dobrych produktów od Ali i Lucka">
+		<a href="https://i.ibb.co/Z113cnY2/produkty-Lucka.webp">
+		<img src="produkty_Lucka_250.webp" alt="Zestaw dobrych produktów Ali i Lucka">
+		</a>
+		<h4>Zestaw dobrych produktów od Ali i Lucka</h4>
+		<p>Tradycyjny zestaw produktów wytworzonych rękami Ali i Lucka: nalewka z pigwy 500 ml, dżem śliwkowy, pomidorki i adżika. To prawdziwa domowa spiżarnia, a nie przemysłowa masówka.<br /><span>Cena wywoławcza - 60 zł</span></p><p>&nbsp;</p>
+	</section>
 	<p>Ponadto kilka osób zapowiedziało swoje produkcje, które na razie pozostają tajemnicą.</p>
 
     <section id="kontakt">
